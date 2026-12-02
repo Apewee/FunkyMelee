@@ -6,7 +6,7 @@
 
 ## Download & install (Windows)
 
-1. Download **[FunkyMelee-Setup.exe](https://github.com/Apewee/FunkyMelee/raw/main/FunkyMelee-Setup.exe)** (44 MB).
+1. Download **[FunkyMelee-Setup.exe](https://github.com/Apewee/FunkyMelee/raw/HEAD/FunkyMelee-Setup.exe)** (44 MB).
 2. Double-click it and press **Install**. That's it. A desktop and Start menu shortcut are created.
    - It installs just for your user account (no admin rights needed) into `%LOCALAPPDATA%\Programs\Funky Melee`.
    - Windows may show **"Windows protected your PC"** because the installer isn't code-signed. Click **More info → Run anyway**.
