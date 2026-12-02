@@ -23,7 +23,9 @@
 - **King of the Castle:** stand alone in the glowing zone to score. It hops between the castle courtyard, the village square and the poppy field.
 - **LAN multiplayer:** host or join games on your local network.
 - **Wardrobe:** dress up as a Crusader Knight, Roman Legionary, Apache Warrior, Samurai, Pictish Warrior, Viking Berserker, Swiss Reisläufer, Shaolin Monk, Māori Toa or Conquistador, in your team colour.
-- **Weapons:** sword, sword & shield (it really blocks), halberd and a bow with zoom.
+- **Weapons:** sword & shield (it really blocks), a halberd you hold to charge (the longer you hold, the harder it hits) and a long-range bow with zoom and wind trails.
+- **Bonked knights turn to ash** and blow away on the wind. Small health bars float over everyone else.
+- **Settings:** rebind every control and set mouse sensitivity (main menu or pause menu → Settings).
 - **Save slots:** up to three knights with their own stats.
 
 ## Controls
@@ -31,13 +33,16 @@
 | Action | Key |
 |---|---|
 | Move / sprint / jump | `W A S D` / `Shift` / `Space` |
-| Attack | Left mouse |
+| Attack (halberd: hold to charge, release to strike) | Left mouse |
 | Side swings | `Q` / `E` |
 | Overhead swing | Right mouse |
 | Block (sword & shield) | Hold right mouse |
 | Bow: draw / zoom | Hold left mouse, release to shoot / hold right mouse |
-| Switch weapon | `1`–`4` |
+| Switch weapon | `1`–`3` |
+| Scoreboard | `Tab` |
 | Pause menu | `Esc` |
+
+All controls except `Esc` can be changed in **Settings**.
 
 ## Playing over LAN
 
