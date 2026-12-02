@@ -1,4 +1,4 @@
-# ⚔️ Funky Melee
+#  Funky Melee
 
 **A wobbly, physics-driven medieval brawl.** Bonk your friends off a floating island, defend the castle courtyard and look fabulous doing it.
 
