@@ -21,7 +21,8 @@
 - **Training Grounds:** practise offline against bots (three difficulty levels) and straw dummies.
 - **Bonk Brawl:** everyone for themselves. +1 for every bonk or knock-off, a bonus point for toppling the leader, −1 for falling off on your own. First to 15 wins.
 - **King of the Castle:** stand alone in the glowing zone to score. It hops between the castle courtyard, the village square and the poppy field.
-- **LAN multiplayer:** host a game, and everyone on your network sees it pop up in **Find LAN Games**. One click to join.
+- **Online multiplayer:** host online and send your friends a 6-character join code. They can be anywhere, with no router setup or IP addresses.
+- **LAN multiplayer:** host on your network, and everyone at home sees the game pop up under **Join Game**. One click to join.
 - **Wardrobe:** dress up as a Crusader Knight, Roman Legionary, Apache Warrior, Samurai, Pictish Warrior, Viking Berserker, Swiss Reisläufer, Shaolin Monk, Māori Toa or Conquistador, in your team colour.
 - **Armory:** carry one weapon of each kind and swap your kit any time, even mid-match (main menu or pause menu → Armory):
 
@@ -51,9 +52,13 @@
 
 All controls except `Esc` can be changed in **Settings**.
 
+## Playing online
+
+One player picks **Host Online** and gets a join code like `NBKFH8` (shown at the top-left of the screen and in the Esc menu, with a **Copy code** button). Everyone else picks **Join Game**, types the code into the box at the top and clicks **Join**. Up to 8 players.
+
 ## Playing over LAN
 
-One player picks **Host LAN Game**; everyone else opens **Find LAN Games**, where open games appear by themselves, and clicks **Join** (or types the host's IP at the bottom). When Windows asks, allow Funky Melee on **private networks**. The game uses UDP ports 7777 (game) and 47777 (discovery).
+One player picks **Host LAN**; everyone else opens **Join Game**, where games on your network appear by themselves, and clicks **Join** (or types the host's IP at the bottom). When Windows asks, allow Funky Melee on **private networks**. The game uses UDP ports 7777 (game) and 47777 (discovery).
 
 ---
 Made with Unity 6.
