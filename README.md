@@ -6,7 +6,7 @@
 
 ## Download & install (Windows)
 
-1. Download **[FunkyMelee-Setup.exe](https://github.com/Apewee/FunkyMelee/raw/HEAD/FunkyMelee-Setup.exe)** (44 MB).
+1. Download **[FunkyMelee-Setup.exe](https://github.com/Apewee/FunkyMelee/raw/HEAD/FunkyMelee-Setup.exe)** (69 MB).
 2. Double-click it and press **Install**. That's it. A desktop and Start menu shortcut are created.
    - It installs just for your user account (no admin rights needed) into `%LOCALAPPDATA%\Programs\Funky Melee`.
    - Windows may show **"Windows protected your PC"** because the installer isn't code-signed. Click **More info → Run anyway**.
@@ -18,13 +18,14 @@
 
 ## What's in the game
 
+- **Three maps:** **Castle Isle**, a castle on a lake island under golden mountains; **Sakura Isle**, a Japanese shrine island with a river and arched bridge; and **The Grand Tourney**, Pompeii's amphitheatre under a red awning, with Vesuvius, the bay and the vineyards around it.
 - **Training Grounds:** practise offline against bots (three difficulty levels) and straw dummies.
 - **Bonk Brawl:** everyone for themselves. +1 for every bonk or knock-off, a bonus point for toppling the leader, −1 for falling off on your own. First to 15 wins.
 - **King of the Castle:** stand alone in the glowing zone to score. It hops between the castle courtyard, the village square and the poppy field.
 - **Online multiplayer:** host online and send your friends a 6-character join code. They can be anywhere, with no router setup or IP addresses.
 - **LAN multiplayer:** host on your network, and everyone at home sees the game pop up under **Join Game**. One click to join.
 - **Wardrobe:** dress up as a Crusader Knight, Roman Legionary, Apache Warrior, Samurai, Pictish Warrior, Viking Berserker, Swiss Reisläufer, Shaolin Monk, Māori Toa or Conquistador, in your team colour.
-- **Armory:** carry one weapon of each kind and swap your kit any time, even mid-match (main menu or pause menu → Armory):
+- **Armory:** carry one weapon of each kind and swap your kit any time, even mid-match (main menu or pause menu → Armory). Every weapon has its picture on its card:
 
   | Primary (one-handed + shield) | Heavy (two-handed) | Auxiliary (ranged) |
   |---|---|---|
