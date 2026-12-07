@@ -4,6 +4,12 @@
 
 ![Funky Melee](castle.png)
 
+## Trailer
+
+[![Watch the Funky Melee trailer](trailer.jpg)](https://github.com/Apewee/FunkyMelee/releases/download/v1.4/FunkyMelee_Trailer.mp4)
+
+**[▶ Watch the trailer](https://github.com/Apewee/FunkyMelee/releases/download/v1.4/FunkyMelee_Trailer.mp4)** (74 s, 1080p, 212 MB). It's also on the [v1.4 release page](https://github.com/Apewee/FunkyMelee/releases/tag/v1.4).
+
 ## Download & install (Windows)
 
 1. Download **[FunkyMelee-Setup.exe](https://github.com/Apewee/FunkyMelee/raw/HEAD/FunkyMelee-Setup.exe)** (69 MB).
